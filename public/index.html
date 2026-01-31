@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>URL Shortener</h1>
+      <p class="subtitle">Paste a long URL and get a short one.</p>
+
+      <form id="shortenForm" class="card">
+        <label class="label" for="longUrl">Long URL</label>
+        <input
+          id="longUrl"
+          name="longUrl"
+          type="text"
+          placeholder="example.com/some/very/long/link"
+          autocomplete="off"
+          required
+        />
+
+        <label class="label" for="customCode">Custom short code (optional)</label>
+        <input
+          id="customCode"
+          name="customCode"
+          type="text"
+          placeholder="myAlias123 (letters/numbers only)"
+          autocomplete="off"
+        />
+        <button id="shortenBtn" type="submit">Shorten URL</button>
+
+        <div id="result" class="result" aria-live="polite"></div>
+      </form>
+
+      <footer class="footer">
+        <span class="hint">Tip: If you omit protocol, we’ll use https://</span>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
